@@ -7,9 +7,9 @@
 class Prism < Formula
   desc "Effect-typed functional language with a call-by-push-value core, via LLVM"
   homepage "https://github.com/sdiehl/prism"
-  url "https://github.com/sdiehl/prism/releases/download/v0.31.0/prism-0.31.0-aarch64-apple-darwin.tar.gz"
-  version "0.31.0"
-  sha256 "392d85bfa88902e24926b09edefc1622181e5506e7bc076a3d5fb7b35c3f795a"
+  url "https://github.com/sdiehl/prism/releases/download/v0.32.0/prism-0.32.0-aarch64-apple-darwin.tar.gz"
+  version "0.32.0"
+  sha256 "8aa5b9fe229f05d9a9ff9fd747a165fd70d22d461342163211f9d7ba08d55b2a"
   license "MIT"
 
   # Ships an Apple Silicon binary only for now.
